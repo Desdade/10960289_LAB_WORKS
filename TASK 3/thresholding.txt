@@ -1,0 +1,12 @@
+Binary Thresholding 
+
+Given:
+- Grayscale pixel value = 180
+- Threshold = 150
+
+- Binary thresholding rule:
+  - Output 255 if pixel ≥ threshold
+  - Output 0 if pixel < threshold
+
+Answer:
+Since 180 ≥ 150, the new pixel value after binary thresholding is 255.
